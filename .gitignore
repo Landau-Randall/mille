@@ -1,5 +1,6 @@
-ref/
 .vscode/
 .codebase-memory/
+ref/
+build/
 
 *.pyc
